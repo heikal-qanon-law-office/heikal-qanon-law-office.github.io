@@ -149,3 +149,4 @@ section{padding-top:64px}.about p{font-size:18px}
 nav{gap:20px;font-size:15px}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+.cg a span{font-size:15px;letter-spacing:0}.cg div{min-width:0}
