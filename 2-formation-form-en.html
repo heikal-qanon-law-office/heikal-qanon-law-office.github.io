@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Company formation intake form | Qanon Law Office</title>
+<style>
+:root{--navy:#0B1226;--gold:#E6B94A;--ink:#101427;--mut:#5C6478;--line:#DDE1EA}
+*{box-sizing:border-box}
+body{margin:0;background:#F4F5F8;color:var(--ink);font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6}
+header{background:var(--navy);color:#fff;padding:18px 16px;border-bottom:2px solid var(--gold)}
+header .wrap{max-width:760px;margin:0 auto}
+header b{font-size:18px}
+header small{display:block;color:#C9D0E2;font-size:12px}
+main{max-width:760px;margin:0 auto;padding:18px 16px 60px}
+h1{font-size:22px;margin:14px 0 4px}
+.sub{color:var(--mut);font-size:14px;margin:0 0 14px}
+.note{background:#FFF8E6;border:1px solid #EFD9A2;border-radius:10px;padding:10px 12px;font-size:13px;margin:0 0 18px}
+fieldset{border:1px solid var(--line);border-radius:12px;background:#fff;margin:0 0 14px;padding:12px 14px}
+legend{font-weight:700;color:var(--navy);padding:0 6px;font-size:14px}
+label.f{display:block;margin:8px 0}
+label.f span{display:block;font-size:13px;color:var(--mut);margin-bottom:4px}
+input[type=text],input[type=email],input[type=tel],input[type=date],select,textarea{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#FBFCFE}
+textarea{min-height:70px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:560px){.row{grid-template-columns:1fr}}
+.chk{display:flex;align-items:center;gap:8px;margin:6px 0;font-size:14px}
+.chk input{width:18px;height:18px}
+.actions{display:flex;flex-direction:column;gap:10px;margin:18px 0 8px}
+.btn{display:block;text-align:center;padding:14px;border-radius:10px;font-weight:700;font-size:16px;border:0;cursor:pointer;text-decoration:none}
+.btn.wa{background:#1FA855;color:#fff}
+.btn.mail{background:var(--navy);color:#fff}
+.btn.pdf{background:#fff;color:var(--navy);border:1px solid var(--line)}
+.hlinks{margin:6px 0 0;font-size:12px}
+.hlinks a{color:#E6B94A;text-decoration:none}
+.hint{font-size:12px;color:var(--mut);text-align:center}
+footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:12px;color:var(--mut);text-align:center}
+</style>
+</head>
+<body>
+<header><div class="wrap"><b>Qanon Law Office</b><small>Legal services for companies and individuals</small></div><div class="wrap"><p class="hlinks"><a href="formation-form.html">العربية</a> · <a href="companies-en.html#formation">Back to corporate services</a></p></div></header>
+<main>
+<h1>Company formation intake form</h1>
+<p class="sub">Information that helps choose the right legal entity. Fill in what you know and leave the rest blank.</p>
+<p class="note">Nothing on this page is stored or sent automatically. When you press send, a ready message opens in WhatsApp or your email app, and you send it yourself.</p>
+
+<form id="f" autocomplete="off">
+<fieldset><legend>A. Applicant</legend>
+<label class="f"><span>Full name</span><input type="text" data-l="Full name"></label>
+<div class="row">
+<label class="f"><span>Role</span><select data-l="Role"><option value=""></option><option>Partner</option><option>Founder</option><option>Company representative</option></select></label>
+<label class="f"><span>Phone / WhatsApp</span><input type="tel" data-l="Phone"></label>
+</div>
+<div class="row">
+<label class="f"><span>Email</span><input type="email" data-l="Email"></label>
+<label class="f"><span>Country of residence</span><input type="text" data-l="Country of residence"></label>
+</div>
+<label class="f"><span>Nationality</span><input type="text" data-l="Nationality"></label>
+</fieldset>
+
+<fieldset><legend>B. Activity</legend>
+<label class="f"><span>Describe the activity in two lines</span><textarea data-l="Activity"></textarea></label>
+<div class="row">
+<label class="f"><span>Sector</span><select data-l="Sector"><option value=""></option><option>Trade</option><option>Services</option><option>Technology</option><option>Industry</option><option>Other</option></select></label>
+<label class="f"><span>Is the activity running now?</span><select data-l="Activity status"><option value=""></option><option>In Egypt</option><option>Abroad</option><option>Not started</option></select></label>
+</div>
+<div class="row">
+<label class="f"><span>Does it need a licence or approval?</span><select data-l="Needs licence"><option value=""></option><option>Yes</option><option>No</option><option>Not sure</option></select></label>
+<label class="f"><span>Authority, if known</span><input type="text" data-l="Licensing authority"></label>
+</div>
+</fieldset>
+
+<fieldset><legend>C. Partners</legend>
+<div class="row">
+<label class="f"><span>Number of partners</span><input type="text" data-l="Number of partners" inputmode="numeric"></label>
+<label class="f"><span>Any foreign partner?</span><select data-l="Foreign partner"><option value=""></option><option>Yes</option><option>No</option></select></label>
+</div>
+<label class="f"><span>Each partner: name — nationality — share — individual or company</span><textarea data-l="Partner details"></textarea></label>
+</fieldset>
+
+<fieldset><legend>D. Capital</legend>
+<div class="row">
+<label class="f"><span>Capital allocated for formation</span><input type="text" data-l="Capital"></label>
+<label class="f"><span>Form</span><select data-l="Capital form"><option value=""></option><option>Cash</option><option>In kind (assets or brand)</option><option>Mixed</option></select></label>
+</div>
+<label class="f"><span>Deposit</span><select data-l="Deposit"><option value=""></option><option>In full</option><option>In stages</option></select></label>
+</fieldset>
+
+<fieldset><legend>E. Management and signing</legend>
+<div class="row">
+<label class="f"><span>Who runs the business day to day</span><input type="text" data-l="Day-to-day manager"></label>
+<label class="f"><span>Who signs for the company</span><input type="text" data-l="Authorised signatory"></label>
+</div>
+<label class="f"><span>Any delegations of authority?</span><select data-l="Delegations"><option value=""></option><option>Yes</option><option>No</option><option>Not sure</option></select></label>
+<label class="f"><span>Decisions needing partners' approval</span><textarea data-l="Reserved decisions"></textarea></label>
+</fieldset>
+
+<fieldset><legend>F. Liability and risk</legend>
+<div class="row">
+<label class="f"><span>Liability you want</span><select data-l="Liability"><option value=""></option><option>Limited to shares</option><option>Unlimited</option><option>Not sure</option></select></label>
+<label class="f"><span>High-risk activity?</span><select data-l="High risk"><option value=""></option><option>Yes</option><option>No</option></select></label>
+</div>
+<label class="f"><span>Risk details if any: finance, real estate, import, cross-border</span><textarea data-l="Risk details"></textarea></label>
+</fieldset>
+
+<fieldset><legend>G. Staff and premises</legend>
+<div class="row">
+<label class="f"><span>Expected employees</span><input type="text" data-l="Employees" inputmode="numeric"></label>
+<label class="f"><span>Registered for social insurance?</span><select data-l="Social insurance"><option value=""></option><option>Yes</option><option>No</option><option>Not sure</option></select></label>
+</div>
+<div class="row">
+<label class="f"><span>Actual premises?</span><select data-l="Premises"><option value=""></option><option>Yes</option><option>No</option></select></label>
+<label class="f"><span>Working from home or online</span><select data-l="Remote work"><option value=""></option><option>Yes</option><option>No</option></select></label>
+</div>
+<label class="f"><span>Premises address if any</span><input type="text" data-l="Premises address"></label>
+</fieldset>
+
+<fieldset><legend>H. Already registered</legend>
+<label class="chk"><input type="checkbox" data-l="Registered: existing company"> Existing company</label>
+<label class="chk"><input type="checkbox" data-l="Registered: trade name"> Trade name</label>
+<label class="chk"><input type="checkbox" data-l="Registered: trademark"> Registered trademark</label>
+<label class="chk"><input type="checkbox" data-l="Registered: contracts before formation"> Contracts signed before formation</label>
+<label class="f"><span>Details of what is registered</span><textarea data-l="Registration details"></textarea></label>
+</fieldset>
+
+<fieldset><legend>I. Timing</legend>
+<div class="row">
+<label class="f"><span>Target start date</span><input type="date" data-l="Target start date"></label>
+<label class="f"><span>Deadline tied to a third party</span><input type="text" data-l="Third-party deadline" placeholder="Bank / investor / client / tender"></label>
+</div>
+</fieldset>
+
+<fieldset><legend>J. Notes</legend>
+<label class="f"><span>Anything else the office should know</span><textarea data-l="Notes"></textarea></label>
+</fieldset>
+
+<div class="actions">
+<button type="button" class="btn wa" id="sendWa">Send on the office WhatsApp</button>
+<button type="button" class="btn mail" id="sendMail">Send to the office email</button>
+<a class="btn pdf" href="#" id="printPdf">Print the form or save as PDF</a>
+</div>
+<p class="hint">The message opens ready in your own app, and you press send. Nothing is stored on the site.</p>
+</form>
+</main>
+<footer>This form is a working paper the office reviews with the client. It is not legal advice, not a commitment to form a company, and not a guarantee that any licence will be issued.<br>Office WhatsApp: 01011484303</footer>
+<script>
+(function(){
+  var WA="201011484303", MAIL="mosstsharak.el.kanony@gmail.com";
+  function collect(){
+    var lines=["Company formation intake form",""];
+    document.querySelectorAll("[data-l]").forEach(function(el){
+      var v = el.type==="checkbox" ? (el.checked?"Yes":"") : (el.value||"").trim();
+      if(v) lines.push(el.getAttribute("data-l")+": "+v);
+    });
+    return lines.join("\n");
+  }
+  document.getElementById("sendWa").addEventListener("click",function(){
+    window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(collect()),"_blank");
+  });
+  document.getElementById("sendMail").addEventListener("click",function(){
+    var s=encodeURIComponent("Company formation intake form"), b=encodeURIComponent(collect());
+    window.location.href="mailto:"+MAIL+"?subject="+s+"&body="+b;
+  });
+  document.getElementById("printPdf").addEventListener("click",function(e){e.preventDefault();window.print();});
+})();
+</script>
+</body>
+</html>
