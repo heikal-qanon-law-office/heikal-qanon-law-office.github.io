@@ -165,3 +165,7 @@ section .lead a,section>.grid+.lead a{color:#EED088}
 
 /* Navy and gold: carries the palette for the article pages that set the category line colour inline */
 p[style*="8a7a52"]{color:#B9C4CE !important}
+
+/* Service nav: five new service links (sizing only, colours and fonts untouched) */
+@media(min-width:821px){.bar{flex-wrap:wrap}nav{order:3;flex-basis:100%;gap:14px;font-size:13px;flex-wrap:wrap;row-gap:0;justify-content:flex-end}nav a{white-space:nowrap}}
+@media(min-width:821px) and (max-width:1100px){nav{gap:12px;font-size:12px}}
