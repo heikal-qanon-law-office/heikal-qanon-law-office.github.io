@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الحجز — HELALY STAYS</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A1F33">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="tb-note"><span class="dot"></span> نسخة تجريبية — الأسعار والصور استرشادية</span>
+    <span class="tb-links">
+      <a href="contact.html">واتساب</a>
+    </span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="HELALY STAYS — الرئيسية">
+      <span class="brand-en"><span class="shine">HELALY STAYS</span><span class="flag-mini" aria-hidden="true"><i class="r"></i><i class="w"></i><i class="b"></i></span></span>
+      <span class="brand-ar">إقامة مفروشة وتسويق عقاري</span>
+    </a>
+    <button class="burger" type="button" aria-label="القائمة" aria-expanded="false" data-burger><span></span><span></span><span></span></button>
+    <nav class="nav" data-nav aria-label="التنقل الرئيسي">
+      <a href="index.html">الرئيسية</a>
+      <a href="units.html">الإقامة</a>
+      <a href="sale.html">التمليك</a>
+      <a href="rent.html">الإيجار</a>
+      <a href="services.html">الخدمات</a>
+      <a href="contact.html">تواصل</a>
+      <a class="nav-lang" href="booking-en.html" hreflang="en" lang="en">EN</a>
+      <a class="nav-cta" href="booking.html">احجز الآن</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="page-head">
+    <div class="wrap">
+      <div class="crumb"><a href="index.html">الرئيسية</a> <span>/</span> <span>الحجز</span></div>
+      <h1>طلب حجز</h1>
+      <p class="lede">اختر الوحدة والتواريخ وأدخل بياناتك. هذا النموذج للعرض فقط ولا يُنشئ حجزًا.</p>
+    </div>
+  </div>
+
+  <section class="section" style="padding-top:26px">
+    <div class="wrap">
+      <form class="two-col" data-booking-form novalidate>
+
+        <div>
+          <div class="panel">
+            <h2>١ — الوحدة والتواريخ</h2>
+            <p class="hint">التقويم والأسعار في هذا النموذج تجريبية.</p>
+            <div class="form-grid">
+              <div class="field full">
+                <label for="b-unit">الوحدة</label>
+                <select id="b-unit" name="unit" data-sum-unit>
+                  <option value="studio-arab-league" data-rate="3500" selected>استوديو — جامعة الدول العربية (المهندسين)</option>
+                  <option value="flat2-mohandessin" data-rate="5200">شقة غرفتين — المهندسين</option>
+                  <option value="flat1-mohandessin" data-rate="3900">شقة غرفة واحدة — المهندسين</option>
+                  <option value="flat3-arab-league" data-rate="7400">شقة ثلاثة غرف — جامعة الدول العربية</option>
+                  <option value="view-minya" data-rate="2900">شقة بإطلالة على النيل — المنيا</option>
+                  <option value="studio-minya" data-rate="2300">استوديو — المنيا</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="b-in">تاريخ الوصول</label>
+                <input id="b-in" name="checkin" type="date" data-sum-in>
+              </div>
+              <div class="field">
+                <label for="b-out">تاريخ المغادرة</label>
+                <input id="b-out" name="checkout" type="date" data-sum-out>
+              </div>
+              <div class="field">
+                <label for="b-guests">عدد الأفراد</label>
+                <select id="b-guests" name="guests" data-sum-guests>
+                  <option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="b-arrival">وقت الوصول المتوقع</label>
+                <select id="b-arrival" name="arrival">
+                  <option>بعد الظهر (2 – 6 م)</option>
+                  <option>مساءً (6 – 10 م)</option>
+                  <option>بعد منتصف الليل</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h2>٢ — بيانات النزيل</h2>
+            <p class="hint">نستخدم البيانات للتواصل وتأكيد الحجز فقط.</p>
+            <div class="form-grid">
+              <div class="field full">
+                <label for="b-name">الاسم بالكامل</label>
+                <input id="b-name" name="name" type="text" autocomplete="name" placeholder="الاسم كما في الهوية">
+              </div>
+              <div class="field">
+                <label for="b-phone">رقم الموبايل / واتساب</label>
+                <input id="b-phone" name="phone" type="tel" dir="ltr" autocomplete="tel" placeholder="+20 1XX XXX XXXX">
+              </div>
+              <div class="field">
+                <label for="b-email">البريد الإلكتروني</label>
+                <input id="b-email" name="email" type="email" dir="ltr" autocomplete="email" placeholder="name@example.com">
+              </div>
+              <div class="field full">
+                <label for="b-notes">ملاحظات (اختياري)</label>
+                <textarea id="b-notes" name="notes" placeholder="عدد الأسرّة، احتياج خاص، وصول متأخر..."></textarea>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+                      <div class="panel">
+            <h2>٣ — إضافات اختيارية</h2>
+            <p class="hint">خدمات تُضاف للحجز، والسعر يُحدَّد على الطلب.</p>
+            <div class="addon-list">
+              <label class="pay-opt"><input type="checkbox" data-addon data-addon-name="مندوب استقبال المطار"><span><b>مندوب استقبال المطار</b><i>السعر عند الطلب · من الشركة مباشرة</i><em>مندوب في صالة الوصول ومتابعة التوصيل.</em></span></label>
+              <label class="pay-opt"><input type="checkbox" data-addon data-addon-name="جولة سياحية"><span><b>جولة سياحية</b><i>السعر عند الطلب · بالتعاون مع مقدم خدمة معتمد</i><em>يوم كامل أو نصف يوم بسيارة خاصة.</em></span></label>
+              <label class="pay-opt"><input type="checkbox" data-addon data-addon-name="سيارة بسواق"><span><b>سيارة بسواق</b><i>السعر عند الطلب · بالتعاون مع مقدم خدمة معتمد</i><em>تنقلات يومية أو استقبال من المطار.</em></span></label>
+              <label class="pay-opt"><input type="checkbox" data-addon data-addon-name="حزمة ضيافة إضافية"><span><b>حزمة ضيافة إضافية</b><i>مشمولة في الشقق الفندقية · عند الطلب لغيرها</i><em>تنظيف دوري وتبديل مفروشات ومستلزمات.</em></span></label>
+            </div>
+            <p class="addon-note">الإضافات تُسعَّر على حدة وتظهر في التأكيد قبل الدفع. التفاصيل في <a class="link-gold" href="services.html">صفحة الخدمات</a>.</p>
+          </div>
+
+<h2>٤ — الموافقة على الشروط</h2>
+            <label class="check">
+              <input type="checkbox" name="terms" required>
+              <span>أوافق على <a class="link-gold" href="booking-policy.html">سياسة الحجز والإلغاء</a> و<a class="link-gold" href="stay-rules.html">شروط الإقامة</a> و<a class="link-gold" href="terms.html">شروط الاستخدام</a>.</span>
+            </label>
+            <div class="notice" data-notice role="status"></div>
+            <button class="btn btn-gold btn-block" type="submit" style="margin-top:16px">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.6-.1-2.1-.7-3.9-2.5-4.6-4.6-.2-.6-.2-1.1-.1-1.6 0-.5.6-1.5 1.2-1.7.2-.1.5-.1.7 0l.9 1.6c.1.2.1.4 0 .6l-.4.6c-.1.2-.1.4 0 .5.5.8 1.1 1.4 1.9 1.9.2.1.4.1.5 0l.6-.4c.2-.1.4-.1.6 0l1.6.9c.1.2.1.5 0 .7z"/></svg>
+              متابعة إلى الدفع
+            </button>
+            <p class="note" style="margin-top:10px">يُفتح واتساب برسالة جاهزة فيها الوحدة والتواريخ والإجمالي. الرقم في هذا النموذج تجريبي.</p>
+          </div>
+        </div>
+
+        <aside>
+          <div class="summary">
+            <div class="sum-head">
+              <h2>ملخص السعر</h2>
+              <span class="temp-tag">تقديري</span>
+            </div>
+            <div class="sum-body">
+              <div class="row"><span>الوحدة</span><span data-sum="unit">استوديو — جامعة الدول العربية</span></div>
+              <div class="row"><span>الوصول</span><span data-sum="in">—</span></div>
+              <div class="row"><span>المغادرة</span><span data-sum="out">—</span></div>
+              <div class="row"><span>عدد الليالي</span><span data-sum="nights">—</span></div>
+              <div class="row"><span>سعر الليلة</span><span data-sum="rate">—</span></div>
+              <div class="row"><span>رسوم تنظيف</span><span data-sum="clean">—</span></div>
+              <div class="row"><span>إضافات</span><span data-sum="addons">لا شيء</span></div>
+              <div class="row total"><span>الإجمالي التقديري</span><span data-sum="total">—</span></div>
+            </div>
+            <div class="sum-foot">
+              <div class="svc" style="margin:0 0 2px;font-size:12px;gap:14px">
+                <span>مدخل خاص</span>
+                <span>تنظيف يومي</span>
+                <span>استقبال ٢٤ ساعة</span>
+              </div>
+              <p class="note">كل الأرقام هنا مؤقتة للعرض. التأمين المسترد والضرائب (إن وجدت) تُضاف بعد اعتماد الأسعار الرسمية.</p>
+              <a class="btn btn-ghost btn-block" href="contact.html">اسأل قبل الحجز</a>
+            </div>
+          </div>
+        
+          <div class="aside-note">
+            <h3>قبل أن تحجز</h3>
+            <ul>
+              <li>الأسعار المعروضة مؤقتة، والسعر النهائي يُعتمد بعد الرد.</li>
+              <li>الطلب لا يُعدّ حجزًا حتى يتم التأكيد على واتساب.</li>
+              <li>الاستقبال من المطار والجولة الإرشادية يُرتّبان قبل الوصول.</li>
+            </ul>
+          </div>
+        </aside>
+
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="brand-en"><span class="shine">HELALY STAYS</span></span>
+        <p>إقامة مفروشة ووحدات للبيع والإيجار في المهندسين والمنيا. الاسم والشعار مؤقتان حتى اعتماد الهوية الرسمية.</p>
+      </div>
+      <div>
+        <h4>صفحات الموقع</h4>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="units.html">الإقامة المفروشة</a></li>
+          <li><a href="sale.html">وحدات للبيع</a></li>
+          <li><a href="rent.html">وحدات للإيجار</a></li>
+          <li><a href="booking.html">الحجز</a></li>
+          <li><a href="services.html">الخدمات</a></li>
+          <li><a href="contact.html">تواصل</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>الصفحات القانونية</h4>
+        <ul>
+          <li><a href="terms.html">شروط الاستخدام</a></li>
+          <li><a href="privacy.html">سياسة الخصوصية</a></li>
+          <li><a href="booking-policy.html">سياسة الحجز والإلغاء</a></li>
+          <li><a href="stay-rules.html">شروط الإقامة</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>تواصل</h4>
+        <ul>
+          <li><a href="contact.html">صفحة التواصل</a></li>
+          <li>واتساب </li>
+          <li>جامعة الدول العربية — المهندسين<br>المنيا — كورنيش النيل</li>
+        </ul>
+      </div>
+    </div>
+      <div class="legal-line">
+      <span><b>شركة الهلالي للتسويق العقاري</b></span>
+      <span>س.ت <span data-cfg="cr">—</span></span>
+      <span>قيد السماسرة <span data-cfg="brokerReg">—</span></span>
+    </div>
+    <div class="foot-note">
+      <span dir="ltr">© 2026 HELALY STAYS</span>
+      <span>نموذج غير منشور — الأسعار والصور والبيانات المعروضة مؤقتة.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/site-config.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

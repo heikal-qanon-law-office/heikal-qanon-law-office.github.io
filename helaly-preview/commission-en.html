@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commission and tax — HELALY STAYS</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A1F33">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="tb-note"><span class="dot"></span> Preview build — prices and photos are indicative</span>
+    <span class="tb-links">
+      <a href="contact-en.html">WhatsApp</a>
+    </span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index-en.html" aria-label="HELALY STAYS — home">
+      <span class="brand-en"><span class="shine">HELALY STAYS</span><span class="flag-mini" aria-hidden="true"><i class="r"></i><i class="w"></i><i class="b"></i></span></span>
+      <span class="brand-ar">Furnished stays &amp; real estate</span>
+    </a>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" data-burger><span></span><span></span><span></span></button>
+    <nav class="nav" data-nav aria-label="Main navigation">
+      <a href="index-en.html">Home</a>
+      <a href="units-en.html">Stays</a>
+      <a href="sale-en.html">For sale</a>
+      <a href="rent-en.html">For rent</a>
+      <a href="services-en.html">Services</a>
+      <a href="contact-en.html">Contact</a>
+      <a class="nav-lang" href="commission.html" hreflang="ar" lang="ar">العربية</a>
+      <a class="nav-cta" href="booking-en.html">Book now</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="page-head"><div class="wrap">
+    <div class="crumb"><a href="index-en.html">Home</a> <span>/</span> <span>Commission and tax</span></div>
+    <h1>Commission and tax</h1>
+    <p class="lede">Commission and taxes are stated up front, so you know exactly what you pay.</p>
+  </div></div>
+  <section class="section" style="padding-top:22px"><div class="wrap">
+    <div class="cards" style="grid-template-columns:repeat(3,1fr)">
+      <article class="unit-card"><div class="uc-body"><span class="uc-area">Commission</span><h3>Agreed before viewing</h3>
+        <p class="uc-sum">A percentage of the sale or rental value, written into the offer before any viewing. Nothing is charged that is not written.</p></div></article>
+      <article class="unit-card"><div class="uc-body"><span class="uc-area">VAT</span><h3><span data-cfg="vat">14%</span> on the commission</h3>
+        <p class="uc-sum">VAT of <span data-cfg="vat">14%</span> applies to the commission and is shown as a separate line from the property value.</p></div></article>
+      <article class="unit-card"><div class="uc-body"><span class="uc-area">Companies</span><h3><span data-cfg="corpDiscount">5%</span> discount and Form 41</h3>
+        <p class="uc-sum">Corporate clients get <span data-cfg="corpDiscount">5%</span> off the commission; withholding tax is deducted and filed on Form 41.</p></div></article>
+    </div>
+    <div class="two-col" style="margin-top:40px">
+      <div class="panel"><h2>Commission calculator</h2>
+        <p class="hint">Enter the property value and the commission rate.</p>
+        <div class="form-grid">
+          <div class="field"><label for="c-amount">Property value (EGP)</label><input id="c-amount" type="text" inputmode="numeric" value="" autocomplete="off"></div>
+          <div class="field"><label for="c-rate">Commission rate (%)</label><input id="c-rate" type="text" inputmode="decimal" placeholder="e.g. 2.5" autocomplete="off"></div>
+          <div class="field"><label for="c-corp">Client</label><select id="c-corp"><option value="1">Individual</option><option value="2">Company (5% discount)</option></select></div>
+        </div>
+        <div class="calc-out" id="calc-out"></div>
+      </div>
+      <aside><div class="summary">
+        <div class="sum-head"><h2>Collection rules</h2></div>
+        <div class="sum-body">
+          <div class="row"><span>Collections above</span><span><span data-cfg="cashLimit">10,000</span> EGP are non-cash</span></div>
+          <div class="row"><span>Methods</span><span>InstaPay · bank transfer · wallet · card</span></div>
+          <div class="row"><span>Invoice</span><span>Issued with the client's tax number</span></div>
+        </div>
+        <div class="sum-foot"><a class="btn btn-gold btn-block" href="contact-en.html">Ask about commission</a>
+          <p class="note">Figures are indicative; final rates are agreed in writing.</p></div>
+      </div></aside>
+    </div>
+  </div></section>
+</main>
+<script>
+(function(){
+  var a=document.getElementById('c-amount'),r=document.getElementById('c-rate'),c=document.getElementById('c-corp'),o=document.getElementById('calc-out');
+  if(!a) return; var VAT=14, DISC=5;
+  function num(v){ v=(v||'').toString().replace(/,/g,'.').replace(/[^0-9.]/g,''); var n=parseFloat(v); return isNaN(n)?0:n; }
+  function money(n){ return n.toLocaleString('en-US',{maximumFractionDigits:0})+' EGP'; }
+  function calc(){
+    var amount=num(a.value), rate=num(r.value);
+    if(!rate){ o.innerHTML='<p class="note-line">Enter the commission rate to calculate.</p>'; return; }
+    var gross=amount*rate/100, disc=c.value==='2'?gross*DISC/100:0, net=gross-disc, vat=net*VAT/100;
+    o.innerHTML='<div class="row"><span>Rate used</span><b>'+rate+'%</b></div>'+
+      '<div class="row"><span>Commission</span><b>'+money(gross)+'</b></div>'+
+      (disc?'<div class="row"><span>Company discount ('+DISC+'%)</span><b>- '+money(disc)+'</b></div>':'')+
+      '<div class="row"><span>VAT ('+VAT+'%)</span><b>'+money(vat)+'</b></div>'+
+      '<div class="row total"><span>Total</span><span>'+money(net+vat)+'</span></div>';
+  }
+  [a,r,c].forEach(function(el){el.addEventListener('input',calc);el.addEventListener('change',calc)});
+  calc();
+})();
+</script>
+
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="brand-en"><span class="shine">HELALY STAYS</span></span>
+        <p>Furnished stays, sales and rentals in Mohandessin and Minya. Name and logo are placeholders until the brand is approved.</p>
+      </div>
+      <div>
+        <h4>SITE PAGES</h4>
+        <ul>
+          <li><a href="index-en.html">Home</a></li>
+          <li><a href="units-en.html">Furnished stays</a></li>
+          <li><a href="sale-en.html">For sale</a></li>
+          <li><a href="rent-en.html">For rent</a></li>
+          <li><a href="booking-en.html">Booking</a></li>
+          <li><a href="contact-en.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>LEGAL PAGES</h4>
+        <ul>
+          <li><a href="terms-en.html">Terms of use</a></li>
+          <li><a href="privacy-en.html">Privacy policy</a></li>
+          <li><a href="booking-policy-en.html">Booking &amp; cancellation</a></li>
+          <li><a href="stay-rules-en.html">House rules</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>CONTACT</h4>
+        <ul>
+          <li><a href="contact-en.html">Contact page</a></li>
+          <li>WhatsApp </li>
+          <li>Arab League St, Mohandessin<br>Minya — Nile Corniche</li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal-line">
+      <span><b>Helaly Real Estate Marketing</b></span>
+      <span>CR <span data-cfg="cr">—</span></span>
+      <span>Broker reg. <span data-cfg="brokerReg">—</span></span>
+    </div>
+    <div class="foot-note">
+      <span dir="ltr">© 2026 HELALY STAYS</span>
+      <span>Unpublished prototype — prices, photos and details are placeholders.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/site-config.js"></script>
+<script src="assets/js/flow.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

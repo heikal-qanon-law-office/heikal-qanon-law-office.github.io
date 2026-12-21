@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Booking — HELALY STAYS</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A1F33">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="tb-note"><span class="dot"></span> Preview build — prices and photos are indicative</span>
+    <span class="tb-links">
+      <a href="contact-en.html">WhatsApp</a>
+    </span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index-en.html" aria-label="HELALY STAYS — home">
+      <span class="brand-en"><span class="shine">HELALY STAYS</span><span class="flag-mini" aria-hidden="true"><i class="r"></i><i class="w"></i><i class="b"></i></span></span>
+      <span class="brand-ar">Furnished stays &amp; real estate</span>
+    </a>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" data-burger><span></span><span></span><span></span></button>
+    <nav class="nav" data-nav aria-label="Main navigation">
+      <a href="index-en.html">Home</a>
+      <a href="units-en.html">Stays</a>
+      <a href="sale-en.html">For sale</a>
+      <a href="rent-en.html">For rent</a>
+      <a href="services-en.html">Services</a>
+      <a href="contact-en.html">Contact</a>
+      <a class="nav-lang" href="booking.html" hreflang="ar" lang="ar">العربية</a>
+      <a class="nav-cta" href="booking-en.html">Book now</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="page-head">
+    <div class="wrap">
+      <div class="crumb"><a href="index-en.html">Home</a> <span>/</span> <span>Booking</span></div>
+      <h1>Booking request</h1>
+      <p class="lede">Pick the unit and dates, add your details, then send the request on WhatsApp. This prototype does not create a real booking.</p>
+    </div>
+  </div>
+
+  <section class="section" style="padding-top:28px">
+    <div class="wrap">
+      <form class="two-col" data-booking-form novalidate>
+
+        <div>
+          <div class="panel">
+            <h2>1 — Unit and dates</h2>
+            <p class="hint">The calendar and rates in this form are placeholders.</p>
+            <div class="form-grid">
+              <div class="field full">
+                <label for="b-unit">Unit</label>
+                <select id="b-unit" name="unit" data-sum-unit>
+                  <option value="studio-arab-league" data-rate="3500" selected>Studio — Arab League St (Mohandessin)</option>
+                  <option value="flat2-mohandessin" data-rate="5200">Two-bedroom — Mohandessin</option>
+                  <option value="flat1-mohandessin" data-rate="3900">One-bedroom — Mohandessin</option>
+                  <option value="flat3-arab-league" data-rate="7400">Three-bedroom — Arab League St</option>
+                  <option value="view-minya" data-rate="2900">Nile-view apartment — Minya</option>
+                  <option value="studio-minya" data-rate="2300">Studio — Minya</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="b-in">Arrival</label>
+                <input id="b-in" name="checkin" type="date" data-sum-in>
+              </div>
+              <div class="field">
+                <label for="b-out">Departure</label>
+                <input id="b-out" name="checkout" type="date" data-sum-out>
+              </div>
+              <div class="field">
+                <label for="b-guests">Guests</label>
+                <select id="b-guests" name="guests" data-sum-guests>
+                  <option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="b-arrival">Expected arrival</label>
+                <select id="b-arrival" name="arrival">
+                  <option>Afternoon (2 – 6 pm)</option>
+                  <option>Evening (6 – 10 pm)</option>
+                  <option>After midnight</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h2>2 — Guest details</h2>
+            <p class="hint">Used to confirm the booking and reach you.</p>
+            <div class="form-grid">
+              <div class="field full">
+                <label for="b-name">Full name</label>
+                <input id="b-name" name="name" type="text" autocomplete="name" placeholder="As shown on your ID">
+              </div>
+              <div class="field">
+                <label for="b-phone">Mobile / WhatsApp</label>
+                <input id="b-phone" name="phone" type="tel" autocomplete="tel" placeholder="+966 5X XXX XXXX">
+              </div>
+              <div class="field">
+                <label for="b-email">Email</label>
+                <input id="b-email" name="email" type="email" autocomplete="email" placeholder="name@example.com">
+              </div>
+              <div class="field full">
+                <label for="b-notes">Notes (optional)</label>
+                <textarea id="b-notes" name="notes" placeholder="Beds, special requests, late arrival..."></textarea>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+                      <div class="panel">
+            <h2>3 — Optional extras</h2>
+            <p class="hint">Services you can add to the booking, priced on request.</p>
+            <div class="addon-list">
+              <label class="pay-opt"><input type="checkbox" data-addon data-addon-name="Airport meeting agent"><span><b>Airport meeting agent</b><i>Price on request · direct from the company</i><em>An agent at arrivals and help with the transfer.</em></span></label>
+              <label class="pay-opt"><input type="checkbox" data-addon data-addon-name="Guided tour"><span><b>Guided tour</b><i>Price on request · with an approved service provider</i><em>A full or half day with a private car.</em></span></label>
+              <label class="pay-opt"><input type="checkbox" data-addon data-addon-name="Car with driver"><span><b>Car with driver</b><i>Price on request · with an approved service provider</i><em>Daily trips or airport pickup.</em></span></label>
+              <label class="pay-opt"><input type="checkbox" data-addon data-addon-name="Extra hospitality package"><span><b>Extra hospitality package</b><i>Included in serviced apartments · on request for others</i><em>Regular cleaning, linen change and supplies.</em></span></label>
+            </div>
+            <p class="addon-note">Extras are priced separately and shown in the confirmation before payment. Details on the <a class="link-gold" href="services-en.html">services page</a>.</p>
+          </div>
+
+<h2>4 — Agreeing to the terms</h2>
+            <label class="check">
+              <input type="checkbox" name="terms" required>
+              <span>I agree to the <a class="link-gold" href="booking-policy-en.html">booking and cancellation policy</a>, the <a class="link-gold" href="stay-rules-en.html">house rules</a> and the <a class="link-gold" href="terms-en.html">terms of use</a>.</span>
+            </label>
+            <div class="notice" data-notice role="status"></div>
+            <button class="btn btn-gold btn-block" type="submit" style="margin-top:16px">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.6-.1-2.1-.7-3.9-2.5-4.6-4.6-.2-.6-.2-1.1-.1-1.6 0-.5.6-1.5 1.2-1.7.2-.1.5-.1.7 0l.9 1.6c.1.2.1.4 0 .6l-.4.6c-.1.2-.1.4 0 .5.5.8 1.1 1.4 1.9 1.9.2.1.4.1.5 0l.6-.4c.2-.1.4-.1.6 0l1.6.9c.1.2.1.5 0 .7z"/></svg>
+              Continue to payment
+            </button>
+            <p class="note" style="margin-top:10px">The request opens WhatsApp with a ready message containing the unit, dates and total. The number in this prototype is temporary.</p>
+          </div>
+        </div>
+
+        <aside>
+          <div class="summary">
+            <div class="sum-head">
+              <h2>Price summary</h2>
+              <span class="temp-tag">Estimate</span>
+            </div>
+            <div class="sum-body">
+              <div class="row"><span>Unit</span><span data-sum="unit">Studio — Arab League St</span></div>
+              <div class="row"><span>Arrival</span><span data-sum="in">—</span></div>
+              <div class="row"><span>Departure</span><span data-sum="out">—</span></div>
+              <div class="row"><span>Nights</span><span data-sum="nights">—</span></div>
+              <div class="row"><span>Nightly rate</span><span data-sum="rate">—</span></div>
+              <div class="row"><span>Cleaning fee</span><span data-sum="clean">—</span></div>
+              <div class="row"><span>Extras</span><span data-sum="addons">None</span></div>
+              <div class="row total"><span>Estimated total</span><span data-sum="total">—</span></div>
+            </div>
+            <div class="sum-foot">
+              <div class="svc" style="margin:0 0 2px;font-size:12px;gap:14px">
+                <span>Private entrance</span>
+                <span>Daily housekeeping</span>
+                <span>24-hour reception</span>
+              </div>
+              <p class="note">All figures are placeholders. The refundable deposit and any taxes are added once the official rates are approved.</p>
+              <a class="btn btn-ghost btn-block" href="contact-en.html">Ask before booking</a>
+            </div>
+          </div>
+        
+          <div class="aside-note">
+            <h3>Before you book</h3>
+            <ul>
+              <li>The rates shown are placeholders; the final rate is confirmed in our reply.</li>
+              <li>A request is not a booking until it is confirmed on WhatsApp.</li>
+              <li>Airport pickup and the guided tour are arranged before arrival.</li>
+            </ul>
+          </div>
+        </aside>
+
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="brand-en"><span class="shine">HELALY STAYS</span></span>
+        <p>Furnished stays, sales and rentals in Mohandessin and Minya. Name and logo are placeholders until the brand is approved.</p>
+      </div>
+      <div>
+        <h4>SITE PAGES</h4>
+        <ul>
+          <li><a href="index-en.html">Home</a></li>
+          <li><a href="units-en.html">Furnished stays</a></li>
+          <li><a href="sale-en.html">For sale</a></li>
+          <li><a href="rent-en.html">For rent</a></li>
+          <li><a href="booking-en.html">Booking</a></li>
+          <li><a href="contact-en.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>LEGAL PAGES</h4>
+        <ul>
+          <li><a href="terms-en.html">Terms of use</a></li>
+          <li><a href="privacy-en.html">Privacy policy</a></li>
+          <li><a href="booking-policy-en.html">Booking &amp; cancellation</a></li>
+          <li><a href="stay-rules-en.html">House rules</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>CONTACT</h4>
+        <ul>
+          <li><a href="contact-en.html">Contact page</a></li>
+          <li>WhatsApp </li>
+          <li>Arab League St, Mohandessin<br>Minya — Nile Corniche</li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal-line">
+      <span><b>Helaly Real Estate Marketing</b></span>
+      <span>CR <span data-cfg="cr">—</span></span>
+      <span>Broker reg. <span data-cfg="brokerReg">—</span></span>
+    </div>
+    <div class="foot-note">
+      <span dir="ltr">© 2026 HELALY STAYS</span>
+      <span>Unpublished prototype — prices, photos and details are placeholders.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/site-config.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
